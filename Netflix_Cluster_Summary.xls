@@ -1,0 +1,5 @@
+kmeans_cluster,Total_Movies,Avg_Runtime,Avg_Release_Year,Common_Rating
+0,973,57.09,2016.49,TV-MA
+1,483,120.22,1986.35,TV-14
+2,2617,107.66,2014.13,TV-14
+3,2053,104.58,2016.53,TV-MA
